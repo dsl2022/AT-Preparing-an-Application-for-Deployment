@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index",
-    "start": "node index",
+    "dev": "node init && nodemon index",
+    "start": "node init && node index",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
